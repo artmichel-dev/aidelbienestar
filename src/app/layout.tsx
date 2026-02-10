@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
+import { Analytics } from "@vercel/analytics/next";
 import { LogoButton } from "./components/LogoButton";
 import "./globals.css";
 
@@ -112,6 +113,7 @@ export default function RootLayout({
         <main className="flex flex-col h-viewport overflow-hidden viewport-content" role="main">
           {children}
         </main>
+        <Analytics />
       </body>
     </html>
   );
